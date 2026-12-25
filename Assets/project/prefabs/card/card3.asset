@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c89364d943b1e842b5ee44f1ef2b47b, type: 3}
+  m_Name: card3
+  m_EditorClassIdentifier: 
+  cardName: "\u66B4\u51FB"
+  description: "\u5BF9\u654C\u4EBA\u9020\u621015\u70B9\u4F24\u5BB3"
+  artwork: {fileID: 21300000, guid: 63648982dc35cde4583195413a34406e, type: 3}
+  damageValue: 15
+  damageReductionBonus: 0
+  applyStatus: 0
+  statusStacks: 0
+  buffToSelf: 0
+  discardDamage: 0
+  discardDrawCount: 0
+  discardReductionBonus: 0
+  discardStatus: 0
+  discardStatusStacks: 0
+  discardStatusToSelf: 0

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b49d8d516d48b8a45b754561aac44e84, type: 3}
+  m_Name: New Relic
+  m_EditorClassIdentifier: 
+  relicName: "\u94B1\u888B"
+  description: "\u7ACB\u5373\u83B7\u5F9710\u4E2A\u91D1\u5E01"
+  icon: {fileID: 21300000, guid: 1ae2c03023081d149bd430744811de10, type: 3}
+  bonusDamageReduction: 0
+  bonusMaxHealth: 0
+  bonusGoldOnPickup: 10
